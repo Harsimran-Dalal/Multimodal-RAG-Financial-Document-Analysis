@@ -1,0 +1,417 @@
+[
+  {
+    "question": "In its Q1 2024 deck, what total revenue did Tesla report for that quarter?",
+    "answer": "$21,301 million.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2024-q1",
+        4,
+        "Total revenues"
+      ]
+    ],
+    "numbers": [
+      "21301 million"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2024-q1": "116ab0e6c5dc24a245f58a0d4812c482a43b97422b39bf79007214f4f5280da1"
+    }
+  },
+  {
+    "question": "How much energy storage did Tesla deploy in Q1 2024, in MWh, as shown in that quarter's operational summary?",
+    "answer": "4,053 MWh.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2024-q1",
+        6,
+        "Storage deployed (MWh)"
+      ]
+    ],
+    "numbers": [
+      "4053 MWh"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2024-q1": "116ab0e6c5dc24a245f58a0d4812c482a43b97422b39bf79007214f4f5280da1"
+    }
+  },
+  {
+    "question": "In Tesla's Q2 2024 update, what operating margin was reported for Q2 2024?",
+    "answer": "6.3%.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2024-q2",
+        4,
+        "Operating margin"
+      ]
+    ],
+    "numbers": [
+      "6.3%"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2024-q2": "2b883e6deda8a7ec674ac948b9bc939c3d2edf93963499c94f75b400cfd32a06"
+    }
+  },
+  {
+    "question": "How many vehicles did Tesla produce in Q2 2024 according to that quarter's update?",
+    "answer": "410,831 vehicles.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2024-q2",
+        6,
+        "Total production"
+      ]
+    ],
+    "numbers": [
+      "410831"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2024-q2": "2b883e6deda8a7ec674ac948b9bc939c3d2edf93963499c94f75b400cfd32a06"
+    }
+  },
+  {
+    "question": "Using the Q3 2024 financial summary, subtract Q2 2024 total revenue from Q3 2024 total revenue. What was the QoQ change in USD millions?",
+    "answer": "$25,182 million − $25,500 million = −$318 million.",
+    "category": "table",
+    "difficulty": "hard",
+    "evidence": [
+      [
+        "tesla-2024-q3",
+        4,
+        "Total revenues"
+      ]
+    ],
+    "numbers": [
+      "-318 million"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2024-q3": "e00d6dcc16f30a3f165ac0577faccb604c7fd6a35fe120f5421387718abaa42a"
+    }
+  },
+  {
+    "question": "What operating cash flow did the Q3 2024 quarterly financial summary report for Q3 2024?",
+    "answer": "$6,255 million of net cash provided by operating activities.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2024-q3",
+        4,
+        "Net cash provided by operating activities"
+      ]
+    ],
+    "numbers": [
+      "6255 million"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2024-q3": "e00d6dcc16f30a3f165ac0577faccb604c7fd6a35fe120f5421387718abaa42a"
+    }
+  },
+  {
+    "question": "What was Tesla's full-year 2024 free cash flow in its Q4 and FY 2024 update?",
+    "answer": "$3,584 million, as originally reported in that update.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2024-q4",
+        5,
+        "Free cash flow"
+      ]
+    ],
+    "numbers": [
+      "3584 million"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2024-q4": "05dfde334f800ec5f0ee140c0dd78409f24ad775e11a0c68f8a6b534b04cafdc"
+    }
+  },
+  {
+    "question": "In its Q1 2025 financial summary, how much GAAP net income attributable to common stockholders did Tesla report for Q1 2025?",
+    "answer": "$409 million.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2025-q1",
+        4,
+        "Net income attributable to common stockholders (GAAP)"
+      ]
+    ],
+    "numbers": [
+      "409 million"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2025-q1": "3cb454f71181afc075c52d9d5f0c1254bfa931c0f992bc84a1c24e86b26df605"
+    }
+  },
+  {
+    "question": "What was Tesla's Q2 2025 capital expenditure outflow per its Q2 2025 financial summary?",
+    "answer": "$2,394 million of spending, shown as ($2,394 million) in the table.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2025-q2",
+        4,
+        "Capital expenditures"
+      ]
+    ],
+    "numbers": [
+      "2394 million"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2025-q2": "2ec32ec8cc3b75243fcdd8edcbcdc6f69fceab6c5c5a8e7cd1b4023767113ed6"
+    }
+  },
+  {
+    "question": "Based on its Q3 2025 operational summary, how many vehicles did Tesla deliver in Q3 2025?",
+    "answer": "497,099 vehicles.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2025-q3",
+        6,
+        "Total deliveries"
+      ]
+    ],
+    "numbers": [
+      "497099"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2025-q3": "78f6db002919ddf60f8f2a4ea1e92bba8f3d1e749b7c2eebd977b8b1677d16da"
+    }
+  },
+  {
+    "question": "How much higher were Q3 2025 deliveries than Q2 2025 deliveries using the Q3 2025 operational summary?",
+    "answer": "497,099 − 384,122 = 112,977 vehicles higher, quarter over quarter.",
+    "category": "table",
+    "difficulty": "hard",
+    "evidence": [
+      [
+        "tesla-2025-q3",
+        6,
+        "Total deliveries"
+      ]
+    ],
+    "numbers": [
+      "112977"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2025-q3": "78f6db002919ddf60f8f2a4ea1e92bba8f3d1e749b7c2eebd977b8b1677d16da"
+    }
+  },
+  {
+    "question": "Compare total vehicle deliveries for FY 2024 in the Q4 2024 deck and FY 2025 in the Q4 2025 deck. What was the change?",
+    "answer": "1,636,129 − 1,789,226 = −153,097 vehicles, year over year.",
+    "category": "table",
+    "difficulty": "hard",
+    "evidence": [
+      [
+        "tesla-2024-q4",
+        8,
+        "Total deliveries"
+      ],
+      [
+        "tesla-2025-q4",
+        7,
+        "Total deliveries"
+      ]
+    ],
+    "numbers": [
+      "-153097"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2024-q4": "05dfde334f800ec5f0ee140c0dd78409f24ad775e11a0c68f8a6b534b04cafdc",
+      "tesla-2025-q4": "05a5eb4fff82710fafa5639deb2127d531b297fd6f6d93af58e72a2869926a18"
+    }
+  },
+  {
+    "question": "For FY 2025, how much energy storage did Tesla report deploying in its Q4 and FY 2025 update?",
+    "answer": "46.7 GWh.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2025-q4",
+        7,
+        "Storage deployed (GWh)"
+      ]
+    ],
+    "numbers": [
+      "46.7 GWh"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2025-q4": "05a5eb4fff82710fafa5639deb2127d531b297fd6f6d93af58e72a2869926a18"
+    }
+  },
+  {
+    "question": "In the Q1 2026 update, what was the Q1 operating margin?",
+    "answer": "4.2%.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2026-q1",
+        4,
+        "Operating margin"
+      ]
+    ],
+    "numbers": [
+      "4.2%"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2026-q1": "585393e06da51f759486ecb8e0cbf8c4eb9372ffb770cbd64037b5bb6ab1e485"
+    }
+  },
+  {
+    "question": "What free cash flow did Tesla report for Q2 2026 in that quarter's financial summary?",
+    "answer": "−$1,092 million.",
+    "category": "table",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2026-q2",
+        4,
+        "Free cash flow"
+      ]
+    ],
+    "numbers": [
+      "-1092 million"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2026-q2": "cf19adfbc01d3959fa9f1b4fe97429c7947c4a687680a337ac6ff20ac8b77bd7"
+    }
+  },
+  {
+    "question": "Using the Q3 2026 operational summary, compare vehicle deliveries with Q2 2026 and Q3 2025. What were the unit changes?",
+    "answer": "486,532 − 480,126 = 6,406 more QoQ; 486,532 − 497,099 = 10,567 fewer YoY.",
+    "category": "table",
+    "difficulty": "hard",
+    "evidence": [
+      [
+        "tesla-2026-q3",
+        5,
+        "Total deliveries"
+      ]
+    ],
+    "numbers": [
+      "6406",
+      "10567"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2026-q3": "1e9ed2f3288c7f22343900a28e76c678063d60b237a15d3e5957619051288f19"
+    }
+  },
+  {
+    "question": "What did Tesla highlight as drivers of its sequential rebound in vehicle deliveries in the Q2 2024 deck?",
+    "answer": "Tesla cited improved consumer sentiment and financing offers that helped offset high interest rates.",
+    "category": "text",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2024-q2",
+        3,
+        "sequential rebound in vehicle deliveries"
+      ]
+    ],
+    "numbers": [],
+    "source_pdf_sha256": {
+      "tesla-2024-q2": "2b883e6deda8a7ec674ac948b9bc939c3d2edf93963499c94f75b400cfd32a06"
+    }
+  },
+  {
+    "question": "Which two operating measures did Tesla call out as record-setting for Q4 2024 in its highlights?",
+    "answer": "Vehicle deliveries and energy storage deployments.",
+    "category": "text",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2024-q4",
+        3,
+        "record quarter for both vehicle deliveries and energy storage deployments"
+      ]
+    ],
+    "numbers": [],
+    "source_pdf_sha256": {
+      "tesla-2024-q4": "05dfde334f800ec5f0ee140c0dd78409f24ad775e11a0c68f8a6b534b04cafdc"
+    }
+  },
+  {
+    "question": "What Model Y manufacturing change did Tesla describe as an industry first in its Q1 2025 highlights?",
+    "answer": "It changed over its Model Y production lines across all factories simultaneously.",
+    "category": "text",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2025-q1",
+        3,
+        "simultaneously changing over production lines across all factories"
+      ]
+    ],
+    "numbers": [],
+    "source_pdf_sha256": {
+      "tesla-2025-q1": "3cb454f71181afc075c52d9d5f0c1254bfa931c0f992bc84a1c24e86b26df605"
+    }
+  },
+  {
+    "question": "Where and when did Tesla say it launched its first Robotaxi service in its Q2 2025 highlights?",
+    "answer": "Austin in June 2025.",
+    "category": "text",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2025-q2",
+        3,
+        "first Robotaxi service launched in Austin in June"
+      ]
+    ],
+    "numbers": [],
+    "source_pdf_sha256": {
+      "tesla-2025-q2": "2ec32ec8cc3b75243fcdd8edcbcdc6f69fceab6c5c5a8e7cd1b4023767113ed6"
+    }
+  },
+  {
+    "question": "Which two storage products did Tesla say it unveiled in the Q3 2025 highlights to simplify large battery installations?",
+    "answer": "Megapack 3 and Megablock.",
+    "category": "text",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2025-q3",
+        3,
+        "unveiled the Megapack 3 and Megablock"
+      ]
+    ],
+    "numbers": [],
+    "source_pdf_sha256": {
+      "tesla-2025-q3": "78f6db002919ddf60f8f2a4ea1e92bba8f3d1e749b7c2eebd977b8b1677d16da"
+    }
+  },
+  {
+    "question": "What revenue milestone did Tesla report on a trailing twelve-month basis in the Q2 2026 highlights?",
+    "answer": "It crossed $100 billion in trailing twelve-month revenue for the first time.",
+    "category": "text",
+    "difficulty": "easy",
+    "evidence": [
+      [
+        "tesla-2026-q2",
+        3,
+        "over $100B in revenue on a trailing twelve-month basis"
+      ]
+    ],
+    "numbers": [
+      "100 billion"
+    ],
+    "source_pdf_sha256": {
+      "tesla-2026-q2": "cf19adfbc01d3959fa9f1b4fe97429c7947c4a687680a337ac6ff20ac8b77bd7"
+    }
+  }
+]

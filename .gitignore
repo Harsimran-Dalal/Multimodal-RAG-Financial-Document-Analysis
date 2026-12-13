@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.venv/
+.notebook-runtime/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/
+data/pages/
+data/processed/
+data/evaluation/
+storage/
